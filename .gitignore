@@ -109,3 +109,6 @@ tools/sink-log.jsonl
 scratch/
 tmp/
 _local/
+
+# Claude Code local settings (may contain secrets)
+**/.claude/settings.local.json
